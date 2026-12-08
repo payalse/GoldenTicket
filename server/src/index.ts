@@ -51,7 +51,7 @@ async function main(): Promise<void> {
   try {
     await ensureSchema();
   } catch (err) {
-    console.error('Could not reach the database. Check DATABASE_URL in server/.env.');
+    console.error('Could not reach the database.');
     console.error(err instanceof Error ? err.message : err);
     process.exit(1);
   }

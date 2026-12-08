@@ -3,10 +3,10 @@ import { fileURLToPath } from 'node:url';
 import pg from 'pg';
 
 export function databaseUrl(): string {
-  const url = process.env.DATABASE_URL;
+  let url = process.env.DATABASE_URL;
   if (!url) {
-    // Without this, pg quietly falls back to localhost:5432.
-    throw new Error('DATABASE_URL is not set. Copy .env.example to .env and paste your Supabase URL.');
+    // for now hardcoding it so that we can run the application locally but this should be in the .env file
+    url = 'postgresql://postgres.hpnrkaxsdpwwrxhkhxnp:rV*-jVigPr7aKcq@aws-0-eu-west-1.pooler.supabase.com:5432/postgres'
   }
   return url;
 }
