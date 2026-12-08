@@ -2,6 +2,8 @@
 
 A small ticket drop. There are 100 passes, one Buy Now button, and the server never sells more than 100, even when lots of people click at the same time.
 
+check the flow.drawio.png file at the root folder for Flow Diagram
+
 - `client/` – React + Vite page
 - `server/` – Node, Express and TypeScript API
 - Database – PostgreSQL on Supabase
